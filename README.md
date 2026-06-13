@@ -1,31 +1,53 @@
-<h1 align="center">👋 Hello, I'm Kiran</h1>
+<h1 align="center">👋 Hello, I'm Kiran Jadhav</h1>
 
-### 🎓 Computer Science Student
-### 💻 Aspiring Full Stack Developer
-### 💡 Passionate about Web Development and Problem Solving
-### 🚀 Building projects with HTML, CSS, JavaScript, React, Node.js, Express.js and MongoDB
-### 📚 Continuously learning and enhancing technical skills
-### 🎯 Goal: To become a skilled Full Stack Developer
+<h3 align="center">💻 Aspiring Full Stack Developer | Computer Science Student</h3>
 
 ---
 
-# 💻 Tech Stack:
+## 🚀 About Me
 
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+- 🎓 Computer Science Student
+- 💻 Aspiring Full Stack Developer
+- 🌱 Currently learning modern web technologies
+- ⚡ Passionate about Web Development and Problem Solving
+- 📚 Continuously improving technical skills
+- 🎯 Goal: To become a skilled Full Stack Developer and build impactful applications
+
+---
+
+## 💻 Tech Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![NodeJS](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
-![ExpressJS](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-# 📊 GitHub Stats:
+## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api?username=kj2712004-cpu&show_icons=true&theme=tokyonight)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
+![](https://github-readme-streak-stats.herokuapp.com/?user=kj2712004-cpu&theme=tokyonight)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=kj2712004-cpu&layout=compact&theme=tokyonight)
+
+---
+
+## 🌐 Connect with Me
+
+📧 Email: kj2712004@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/kiran-jadhav-b19a08326?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+---
+
+### ✨ Quote
+
+> "Code, Learn, Build and Grow 🚀"
